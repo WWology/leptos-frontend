@@ -18,5 +18,21 @@
     "tailwindCSS.includeLanguages": {
         "rust": "html",
         "*.rs": "html"
-    }
+    },
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "on",
+        "strings": true
+    },
+    "css.validate": false,
+    "tailwindCSS.emmetCompletions": true,
+    "editor.fontFamily": "Monaspace Radon NF",
+    "editor.codeLensFontFamily": "Monaspace Krypton NF",
+    "editor.inlineSuggest.fontFamily": "Monaspace Krypton NF",
+    "debug.console.fontFamily": "Monaspace Krypton NF",
+    "terminal.integrated.fontFamily": "Monaspace Krypton NF",
+    "chat.editor.fontFamily": "Monaspace Krypton NF",
+    "chat.fontFamily": "Monaspace Krypton NF",
+    "errorLens.fontFamily": "Monaspace Krypton NF",
+    "gitlens.currentLine.fontFamily": "Monaspace Krypton NF",
 }
